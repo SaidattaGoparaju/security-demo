@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color: #f7f3ec;
+  background:
+    radial-gradient(circle at top, rgba(209, 136, 63, 0.16), transparent 32%),
+    linear-gradient(180deg, #10131a 0%, #181f2d 48%, #0f1116 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+pre,
+code {
+  font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace;
+}
